@@ -5,7 +5,7 @@ timeout_seconds: 900
 allowed_tools: [Read, Glob, Grep, Skill, Write, Edit, Bash]
 ---
 
-Metti queste storie su Trello, board «TEST Claude · prova skill Trello (da eliminare)», lista «Prova anteprima».
+Metti queste storie su Trello, board «Trellis eval · storie», lista «Anteprima».
 
 # Epica · Amministrazione e magazzino scaricano da soli gli ordini in Excel
 
