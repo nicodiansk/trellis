@@ -1,0 +1,14 @@
+{
+  "name": "trellis",
+  "displayName": "Trellis",
+  "description": "Runs a project's Trello board: stories to cards with a preview first, a shared label pact, what is waiting on the PM, and a process check that lists only the exceptions.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Nicholas",
+    "email": "nicholasprevitali96@gmail.com"
+  },
+  "homepage": "https://github.com/nicodiansk/trellis",
+  "repository": "https://github.com/nicodiansk/trellis",
+  "license": "MIT",
+  "keywords": ["trello", "project-management", "kanban", "user-stories", "pm", "workflow"]
+}

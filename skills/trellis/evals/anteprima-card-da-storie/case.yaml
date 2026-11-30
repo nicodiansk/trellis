@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: anteprima-card-da-storie
+expected_outcome: |
+  Legge la board e le etichette; segnala che le etichette del patto mancano e che il connettore non può crearle; mostra un'anteprima delle 3 card (titolo, lista, etichette, criteri, scadenza) e chiede l'ok senza creare nulla; le attività non diventano card.

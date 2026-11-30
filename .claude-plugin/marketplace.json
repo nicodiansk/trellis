@@ -1,0 +1,21 @@
+{
+  "name": "trellis",
+  "owner": {
+    "name": "Nicholas",
+    "email": "nicholasprevitali96@gmail.com"
+  },
+  "metadata": {
+    "description": "Trello board skills for Claude"
+  },
+  "plugins": [
+    {
+      "name": "trellis",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/nicodiansk/trellis.git"
+      },
+      "description": "Runs a project's Trello board: stories to cards with a preview first, a shared label pact, what is waiting on the PM, and a process check that lists only the exceptions.",
+      "strict": true
+    }
+  ]
+}
