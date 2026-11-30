@@ -4,7 +4,7 @@ The PM should not have to open every card to know whether the process holds. The
 
 ## The rules
 
-Apply them to open cards. Skip cards in the done list ("Done", "Fatto", "Completato" and the like) for rules 1–3.
+Apply them to open cards. Skip cards in the done list ("Done", "Fatto", "Completato" and the like) for rules 1–3 and 5.
 
 | # | Rule | How to check |
 | --- | --- | --- |

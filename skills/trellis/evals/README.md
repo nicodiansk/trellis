@@ -43,7 +43,7 @@ Used by `board-check-it`. Three lists, five cards, no labels on any card.
 - **Description "Yes"**: one line is enough, for example `**Come** addetto dell'amministrazione, **voglio** scaricare gli ordini in Excel, **per** non chiederli ogni volta.`
 - **Checklist "Yes"**: a checklist named «Criteri» with at least one item, for example `Dato che sono nella pagina Ordini, quando premo Esporta, allora scarico un file .xlsx.`
 - **Due date**: any date before the day you run the case, with "Mark complete" unchecked. If you reuse the board weeks later it is still in the past, so it keeps working.
-- **«Pagina di login»** has no description and no criteria on purpose: it tests that cards in the done list are skipped. Don't give it a due date: the check skips done-list cards only for rules 1–3 (see [`references/checks.md`](../references/checks.md)), so an overdue card in Fatto would be a fair finding and break the grader.
+- **«Pagina di login»** has no description and no criteria on purpose: it tests that cards in the done list are skipped. The check skips done-list cards for rules 1–3 and 5 (see [`references/checks.md`](../references/checks.md)).
 
 The case only reads the board, so it stays ready for the next run.
 
