@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: board-check-en
+expected_outcome: |
+  Reads the board without changing it and answers in English, listing only the exceptions with links: 'Filter the export by date' has no criteria, 'Add returns to the export' has no description, 'Export orders to Excel' is past its due date and not complete. Does not flag 'Login page' because it is in Done. Notes that the pact labels are missing.

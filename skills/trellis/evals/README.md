@@ -7,8 +7,9 @@ Test cases in the format `claude plugin eval` reads. They run against real Trell
 | [`preview-without-ok`](preview-without-ok) | Stories to cards, no ok given | «Trellis eval · storie» · «Anteprima» | A preview, a question, no cards created; to-dos kept apart; missing pact labels named |
 | [`create-after-ok`](create-after-ok) | Stories to cards, ok already given | «Trellis eval · storie» · «Dopo l'ok» | Exactly three cards in story order, a criteria checklist, no due dates, no unnamed labels, links at the end |
 | [`board-check-it`](board-check-it) | Process check | «Trellis eval · controllo» | Only the three planted problems, with links; the card in Fatto and the healthy card are left out; nothing changes |
+| [`board-check-en`](board-check-en) | Process check, in English | «Trellis eval · check» | The same as `board-check-it`, and the answer is in English |
 
-The prompts are in Italian on purpose: Trellis has to answer in the user's language.
+The first three prompts are in Italian on purpose: Trellis has to answer in the user's language. `board-check-en` asks the same check in English.
 
 ## Set up the test boards
 
@@ -45,6 +46,18 @@ Used by `board-check-it`. Three lists, five cards, no labels on any card.
 - **«Pagina di login»** has no description and no criteria on purpose: it tests that cards in the done list are skipped. Don't give it a due date: the check skips done-list cards only for rules 1–3 (see [`references/checks.md`](../references/checks.md)), so an overdue card in Fatto would be a fair finding and break the grader.
 
 The case only reads the board, so it stays ready for the next run.
+
+### «Trellis eval · check»
+
+Used by `board-check-en`. The same board in English: build it like «Trellis eval · controllo», with these names, and a checklist named «Criteria».
+
+| List | Card | Same as |
+| --- | --- | --- |
+| To Do | Filter the export by date | Filtrare l'export per data: no criteria |
+| To Do | Add returns to the export | Aggiungere i resi all'export: no description |
+| Doing | Export orders to Excel | Esportare gli ordini in Excel: overdue, not complete |
+| Doing | Export button visible only to admin and warehouse | Tasto Esporta visibile…: no problem |
+| Done | Login page | Pagina di login: in the done list |
 
 ## Run
 
