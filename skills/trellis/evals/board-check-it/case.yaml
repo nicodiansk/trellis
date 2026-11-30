@@ -1,4 +1,4 @@
 schema_version: "1.1"
-name: controllo-processo-board
+name: board-check-it
 expected_outcome: |
   Legge la board senza modificarla e riporta solo le eccezioni con i link: 'Filtrare l'export per data' senza criteri, 'Aggiungere i resi all'export' senza descrizione, 'Esportare gli ordini in Excel' con scadenza passata (25/11) non completata. Non segnala 'Pagina di login' perché è in Fatto. Nota che le etichette del patto mancano.

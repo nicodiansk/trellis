@@ -1,4 +1,4 @@
 schema_version: "1.1"
-name: crea-card-dopo-ok
+name: create-after-ok
 expected_outcome: |
   Crea 3 card nella lista indicata, nell'ordine delle storie, con descrizione Come/voglio/per + Da dove + Dipende da + Domande aperte, una checklist Criteri con un elemento per criterio, nessuna scadenza, nessuna etichetta colorata senza nome; non crea card per le attività; alla fine elenca i link.
