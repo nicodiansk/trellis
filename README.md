@@ -79,11 +79,11 @@ Three cases on real Trello boards, run with and without the skill (30 November 2
 
 | Case | With Trellis | Without |
 | --- | --- | --- |
-| Stories on the board, no ok given | **6/6** · preview only | 1/6 · created 5 cards without asking |
-| Stories on the board, after the ok | **7/7** | 4/7 · to-dos became cards, a past due date at a made-up time |
-| Check a board with 3 planted problems | **7/7** | 5/7 · flagged a finished card, invented rules |
+| Stories on the board, no ok given · `preview-without-ok` | **6/6** · preview only | 1/6 · created 5 cards without asking |
+| Stories on the board, after the ok · `create-after-ok` | **7/7** | 4/7 · to-dos became cards, a past due date at a made-up time |
+| Check a board with 3 planted problems · `board-check-it` | **7/7** | 5/7 · flagged a finished card, invented rules |
 
-The cases are in [`skills/trellis/evals/`](skills/trellis/evals), in the format `claude plugin eval` reads. They point at test boards: change the board names before you run them.
+The cases are in [`skills/trellis/evals/`](skills/trellis/evals), in the format `claude plugin eval` reads. They run on test boards you build by hand: [`evals/README.md`](skills/trellis/evals/README.md) says how. A fourth case, `board-check-en`, asks for the same check in English and hasn't been measured yet.
 
 ## What the connector can't do
 
@@ -107,7 +107,7 @@ skills/trellis/
 │   ├── cards.md             the preview, the card layout, the order of calls
 │   └── checks.md            the seven rules and how to report them
 ├── assets/card-description.md
-└── evals/                   three test cases
+└── evals/                   four test cases
 ```
 
 `SKILL.md` stays short; Claude opens the references only when a job needs them. The instructions are in English and Claude answers in your language: English and Italian templates are built in.
